@@ -1,77 +1,86 @@
 {
   "enable_development_mode": false,
-  "company_name": "Tyska Alexander Orthodontics",
-  "domain": "taortho.com",
-  "email": "info@mandtortho.com",
+  "company_name": "Hentscher-Johnson Orthodontics",
+  "domain": "hentscherjohnsonortho.com",
+  "email": "info@hentscherjohnsonortho.com",
   "phone": {
-    "number": "(716) 759-8323",
-    "href": "tel:+17167598323",
-    "aria": "7 1 6, 7 5 9, 8 3 2 3"
+    "number": "(618) 400-0900",
+    "href": "tel:+16184000900",
+    "aria": "6 1 8, 4 0 0, 0 9 0 0"
   },
   "location": [
     {
-      "title": "Clarence Office",
+      "title": "Columbia Office",
       "address": {
-        "street": "9650 Main Street",
-        "suite": "",
-        "city_state": "Clarence, NY 14031",
+        "street": "220 Admiral Trost Dr.",
+        "suite": "Suite A",
+        "city_state": "Columbia, IL 62236",
         "coordinates": {
-          "longitude": "-78.6314355",
-          "latitude": "42.9736638"
+          "longitude": "",
+          "latitude": ""
         }
       },
       "phone": {
-        "number": "(716) 759-8323",
-        "href": "tel:+17167598323"
+        "number": "(618) 400-0900",
+        "href": "tel:+16184000900"
       },
-      "email": "info@mandtortho.com",
+      "email": "info@hentscherjohnsonortho.com",
       "hours": [
         {
           "day": "Monday",
-          "time": "8:30 am \t6:30 pm"
+          "time": "Closed"
         },
         {
           "day": "Tuesday",
-          "time": "8:30 am \t6:30 pm"
+          "time": "9:00 AM - 5:00 PM"
         },
         {
           "day": "Wednesday",
-          "time": "8:00 am \t11:30 am"
+          "time": "8:00 AM - 4:00 PM"
         },
         {
           "day": "Thursday",
-          "time": "8:00 am \t6:00 pm"
+          "time": "7:30 AM - 3:00 PM"
         },
         {
           "day": "Friday",
-          "time": "8:00 am \t11:30 am"
+          "time": "Closed (open for emergencies)"
         }
       ],
       "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
+        "href": "https://www.google.com/maps/search/?api=1&query=220+Admiral+Trost+Dr+Suite+A+Columbia+IL+62236",
         "label": "Get Directions"
       },
       "special_note": ""
     },
     {
-      "title": "Tonawanda Office",
+      "title": "Waterloo Office",
       "address": {
-        "street": "1077 Delaware Rd",
+        "street": "200 E. Mill St.",
         "suite": "",
-        "city_state": "Tonawanda, NY 14223",
+        "city_state": "Waterloo, IL 62298",
         "coordinates": {
-          "longitude": "-78.8730228",
-          "latitude": "42.9901241"
+          "longitude": "",
+          "latitude": ""
         }
       },
       "phone": {
-        "number": "(716) 875-0405",
-        "href": "tel:+17168750405"
+        "number": "(618) 400-0900",
+        "href": "tel:+16184000900"
       },
-      "email": "info@mandtortho.com",
-      "hours": [],
+      "email": "info@hentscherjohnsonortho.com",
+      "hours": [
+        {
+          "day": "Monday",
+          "time": "9:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tuesday - Sunday",
+          "time": "Closed"
+        }
+      ],
       "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=1077+Delaware+Rd+Tonawanda+NY+14223",
+        "href": "https://www.google.com/maps/search/?api=1&query=200+E+Mill+St+Waterloo+IL+62298",
         "label": "Get Directions"
       },
       "special_note": ""
@@ -95,27 +104,27 @@
     "links": [
       {
         "icon": "tooth-two-v1",
-        "text": "9650 Main Street, Clarence, NY 14031",
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
-        "label": "View 9650 Main Street, Clarence, NY 14031 on google maps",
+        "text": "220 Admiral Trost Dr., Suite A, Columbia, IL 62236",
+        "href": "https://www.google.com/maps/search/?api=1&query=220+Admiral+Trost+Dr+Suite+A+Columbia+IL+62236",
+        "label": "View 220 Admiral Trost Dr., Suite A, Columbia, IL 62236 on Google Maps",
         "new_window": true
       },
       {
         "icon": "phone",
-        "text": "(716) 759-8323",
-        "href": "tel:+17167598323",
-        "label": "Call 7 1 6. 7 5 9. 8 3 2 3.",
+        "text": "(618) 400-0900",
+        "href": "tel:+16184000900",
+        "label": "Call 6 1 8. 4 0 0. 0 9 0 0.",
         "new_window": false
       }
     ],
     "announcement": {
       "icon": "tooth-two-v2",
-      "label": "",
-      "text": "",
-      "mobile_text": "",
+      "label": "Schedule your complimentary consultation",
+      "text": "Request a complimentary consultation in person or virtually — flexible financing available.",
+      "mobile_text": "Request a consultation",
       "modal": {
-        "title": "",
-        "text": ""
+        "title": "Schedule a Complimentary Consultation",
+        "text": "Our team offers complimentary in-person and virtual consultations. We’ll review treatment options, answer your questions and discuss financing so you can take the first step toward a confident, healthy smile."
       }
     }
   },
@@ -132,7 +141,7 @@
           "path": "/contact",
           "hash": "#form",
           "external": false,
-          "include_icon": true,
+          "include_icon": false,
           "icon": "tooth-two-v2",
           "color": "primary"
         }
@@ -150,7 +159,19 @@
   "footer": {
     "social_media": [
       {
-        "href": "https://www.youtube.com/channel/UC1pgQhnbNQ7Mf0xFm_2KF-g",
+        "href": "https://www.facebook.com/HentscherJohnsonOrtho",
+        "icon": "facebook"
+      },
+      {
+        "href": "https://www.instagram.com/hjortho/",
+        "icon": "instagram"
+      },
+      {
+        "href": "https://x.com/HJOrthodontics",
+        "icon": "twitter"
+      },
+      {
+        "href": "https://www.youtube.com/channel/UCFXnVc5ekVuIrTNaM8dvytQ",
         "icon": "youtube"
       }
     ],
@@ -158,12 +179,12 @@
   },
   "enable_popup": false,
   "popup": {
-    "title": "",
-    "text": "",
+    "title": "Welcome to Hentscher-Johnson Orthodontics",
+    "text": "Board-certified orthodontics with advanced technology and a friendly, patient-first approach. Schedule a complimentary consultation today.",
     "image": {
-      "src": "",
+      "src": "https://hentscherjohnsonortho.com/wp-content/uploads/2025/09/HJO_vertical_2-color.png",
       "webp": "",
-      "alt": "",
+      "alt": "Hentscher-Johnson Orthodontics logo",
       "aria_hidden": false,
       "bgColor": "",
       "imageBackground": false,
@@ -171,7 +192,9 @@
       "objectPosition": "",
       "forceAlt": "",
       "loading_mask": "",
-      "image_selection_hints": null
+      "image_selection_hints": {
+        "context_category": "About Hero"
+      }
     }
   }
 }
